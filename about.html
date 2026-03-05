@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About AI</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<h1 class="logo">AI Evolution</h1>
+<nav>
+<ul class="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html" class="active">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="about-section">
+
+<div class="about-intro reveal">
+<h2>AI Tarixi va Rivojlanishi</h2>
+<p>
+Sun’iy intellekt 1956-yildan boshlab rivojlanib, bugungi kunda global texnologik inqilobga aylandi. 
+AI sog‘liqni saqlash, moliya, sanoat va kundalik hayotimizni tubdan o‘zgartirmoqda.
+</p>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item reveal">
+<div class="year">1956</div>
+<div class="content">
+<h3>AI atamasi paydo bo‘ldi</h3>
+<p>Dartmouth konferensiyasida “Artificial Intelligence” atamasi ilk bor ishlatildi.</p>
+</div>
+</div>
+
+<div class="timeline-item reveal">
+<div class="year">2016</div>
+<div class="content">
+<h3>AlphaGo g‘alabasi</h3>
+<p>Google DeepMind yaratgan AlphaGo inson chempionini mag‘lub etdi.</p>
+</div>
+</div>
+
+<div class="timeline-item reveal">
+<div class="year">2023+</div>
+<div class="content">
+<h3>Generativ AI portlashi</h3>
+<p>ChatGPT, Midjourney va boshqa generativ modellar global miqyosda ommalashdi.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+<div class="cursor2"></div>
+
+<!-- Particles Background -->
+<div id="particles-js"></div>
+
+<!-- Particles JS CDN -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+/* PARTICLES BACKGROUND */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    size: { value: 3 },
+    color: { value: "#00f5ff" },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00f5ff",
+      opacity: 0.4
+    },
+    move: { speed: 2 }
+  }
+});
+
+/* CURSOR ANIMATION */
+const cursor = document.querySelector(".cursor");
+const cursor2 = document.querySelector(".cursor2");
+
+document.addEventListener("mousemove", e => {
+  cursor.style.top = e.clientY + "px";
+  cursor.style.left = e.clientX + "px";
+  cursor2.style.top = e.clientY + "px";
+  cursor2.style.left = e.clientX + "px";
+});
+</script>
+<footer>
+<p>© 2026 AI Future</p>
+</footer>
+
+<script>
+window.addEventListener('scroll', reveal);
+
+function reveal() {
+  var reveals = document.querySelectorAll('.reveal');
+  for (var i = 0; i < reveals.length; i++) {
+    var windowHeight = window.innerHeight;
+    var elementTop = reveals[i].getBoundingClientRect().top;
+    var elementVisible = 100;
+
+    if (elementTop < windowHeight - elementVisible) {
+      reveals[i].classList.add('active');
+    }
+  }
+}
+</script>
+
+</body>
+</html>
